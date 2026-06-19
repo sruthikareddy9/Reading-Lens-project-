@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>OCR Dashboard</title>
+</head>
+<body>
+
+<h1 align="center">
+OCR TEXT DETECTION SYSTEM
+</h1>
+
+<center>
+
+<form
+action="/extract"
+method="POST"
+enctype="multipart/form-data">
+
+<input
+type="file"
+name="image"
+required>
+
+<br><br>
+
+<button type="submit">
+Extract Text
+</button>
+
+</form>
+
+<br><br>
+
+<textarea
+rows="20"
+cols="80">
+
+{{ extracted_text }}
+
+</textarea>
+
+</center>
+
+</body>
+</html>
